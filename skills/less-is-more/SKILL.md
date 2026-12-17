@@ -25,8 +25,9 @@ person. Keep the features, style, and scope the user asked for.
 - Delete copy that says what the page already shows.
 - Leave off details this reader won't use, including how the page or system
   was built.
-- Put each detail next to what it describes, and let fuller detail wait behind
-  a hover or a click.
+- Show what people need to decide next to the action. For example, say which
+  files will be deleted before asking someone to confirm. If you tuck away
+  supporting details, keep them reachable by touch and keyboard.
 
 ## Write copy for the person
 

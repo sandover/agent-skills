@@ -1,6 +1,6 @@
 ---
 name: explain-software
-description: Explain software to Brandon in plain, concrete, visual terms that build on what Brandon already knows. Use for every explanation of software at any size, from a one-line status update to a design document, including progress notes, reports on what you built or changed, test and run results, failures, design proposals and tradeoffs, architecture, diagrams, and drafts Brandon will pass to teammates or clients. Apply it without waiting to be asked, and especially when Brandon asks for plain English, a tldr, a sitrep, or says something doesn't make sense.
+description: Explain how software works, why it failed, or what a design choice changes. Use for walkthroughs, troubleshooting explanations, tradeoffs, and drafts for teammates or clients. Use shared writing guidance for routine status updates unless the reader needs help understanding the result.
 ---
 
 # Explain software
